@@ -1,0 +1,16 @@
+[package]
+name = "Angelica_wgpu"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glow = "0.17.0" # This is just used for OGL constants to map to WGPU
+jni = "0.22.4"
+pollster = "0.4.0"
+wgpu = { version = "29.0.1", features = ["spirv"] }
+raw-window-handle = "0.6.2"
+
+[lib]
+name = "angelica_wgpu"
+crate-type = ["cdylib"]
+
