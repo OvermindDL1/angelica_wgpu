@@ -20,7 +20,7 @@
 !COPYING*
 
 # Documentation files
-!*.md
+!/*.md
 
 # Rust Build files
 !/**/Cargo.toml

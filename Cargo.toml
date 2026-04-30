@@ -5,9 +5,11 @@ edition = "2024"
 
 [dependencies]
 glow = "0.17.0" # This is just used for OGL constants to map to WGPU
+glsl = "7.0.0" # TODO:  Just a parser for compute shaders, remove when those are gone
 jni = "0.22.4"
 pollster = "0.4.0"
-wgpu = { version = "29.0.1", features = ["spirv"] }
+wgpu = { version = "29.0.1", features = ["spirv", "glsl", "naga-ir"] }
+regex = "1.12.3"
 raw-window-handle = "0.6.2"
 
 [lib]
